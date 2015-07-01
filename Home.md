@@ -18,12 +18,22 @@ Along with gaining attention, there will also be in-app purchases that will go s
 
 ## Tweetpitch
 
+New York Harbor's oyster population is dying fast, and it needs your help to survive, or else the Harbor will be toxic forever! #Oystr
+
 ## Icon
+
+
 
 ## Try out our mobile web site
 
+oyster.azurewebsite.net
+
 ## Pic of our persona
 
+
+
 ## Pics of our design
+
+
 
 ## Presentation 
