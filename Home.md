@@ -26,8 +26,7 @@ New York Harbor's oyster population is dying fast, and it needs your help to sur
 
 ## Try out our mobile web site
 
-oyster.azurewebsite.net
-
+[Play the Game!](oystr.azurewebsite.net)
 ## Pic of our persona
 
 
