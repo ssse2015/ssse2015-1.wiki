@@ -6,15 +6,15 @@ Seidenberg Summer Scholars Group 1
 
 ## Info
 
-This app is a game made to raise awareness of the Billion Oyster Project.
+This app is a game made to raise awareness of the Billion Oyster Project. It has a casual and fun game-play and is addicting and educational.
 
 ## Summary 
 
-In the game, you click oysters to make more oysters. Starting with just one oyster, you upsize, getting more space and more oysters with the eventual goal of 1 billion oysters. You get pearls to help you along, and learn things about the project along the way. 
+To play, a player will click on an oyster in order to earn pearls. Pearls act as currency and allow you to buy more oysters. You can place oysters strategically to allow them to breed. The goal is to foster one billion oysters in order to clean the harbor.
 
 ## Benefit for the Billion Oyster Project
 
-Along with gaining attention, there will also be in-app purchases that will go straight towards the project.
+This app is designed to educate people about oysters and the Billion Oyster Project and to get people excited to help the project. Along with gaining attention, there will also be in-app purchases that will go straight towards the project.
 
 ## Tweetpitch
 
