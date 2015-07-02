@@ -22,7 +22,7 @@ New York Harbor's oyster population is dying fast, and it needs your help to sur
 
 ## Icon
 
-![](https://github.com/ssse2015/ssse2015-1/blob/master/pearlofwisdom.png?raw=true)
+![](https://github.com/ssse2015/ssse2015-1/blob/master/oystricon.png?raw=true)
 
 ## Try out our mobile web site
 
