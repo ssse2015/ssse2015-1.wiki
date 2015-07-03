@@ -1,4 +1,4 @@
-![](https://github.com/ssse2015/ssse2015-1/blob/master/20150702_094422.jpg)Seidenberg Summer Scholars Group 1
+Seidenberg Summer Scholars Group 1
 
 ## App name: Oystr
 
