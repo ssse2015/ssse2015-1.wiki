@@ -1,4 +1,4 @@
-Seidenberg Summer Scholars Group 1
+![](https://github.com/ssse2015/ssse2015-1/blob/master/20150702_094422.jpg)Seidenberg Summer Scholars Group 1
 
 ## App name: Oystr
 
@@ -30,9 +30,10 @@ New York Harbor's oyster population is dying fast, and it needs your help to sur
 ## Pic of our persona
 
 
-
+![](https://github.com/ssse2015/ssse2015-1/blob/master/20150702_094422.jpg)
 ## Pics of our design
 
+![](https://github.com/ssse2015/ssse2015-1/blob/master/1.png)
 
 
 ## Presentation 
